@@ -3,6 +3,12 @@ An open source GameCube Controller heartbeat module.
 
 Ordering guide can be found in the [GitHub release](https://github.com/Savestate2A03/open-heartbeat-module/releases).
 
+# Cutting Rumble Bracket to Size
+
+A bit of a rough image, hopefully v2.0 will not need these (or as many) changes (assuming I ever finish it)
+
+<img width="1404" height="1482" alt="image" src="https://github.com/user-attachments/assets/58bfe4f9-d8fa-4ac0-9fdd-04c71d3066ce" />
+
 # Images
 
 ![image](https://user-images.githubusercontent.com/22358804/200148201-aeec1386-63b8-4077-9df0-0749c5e4dc24.png)
